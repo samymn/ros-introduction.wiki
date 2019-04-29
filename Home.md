@@ -121,7 +121,7 @@ rosrun rqt_graph rqt_graph
 
 What is important:
 - ```/cmd_vel```
-Type: geometry_msgs/Twist. Controls the vehicle speed.
+Type: [geometry_msgs/Twist](http://docs.ros.org/melodic/api/geometry_msgs/html/msg/Twist.html). Controls the vehicle speed.
 
 - ```/joint_states```
 Type: [sensor_msgs/JointState](http://docs.ros.org/api/sensor_msgs/html/msg/JointState.html).
@@ -132,22 +132,33 @@ Type: [nav_msgs/Odometry](http://docs.ros.org/api/nav_msgs/html/msg/Odometry.htm
 Shows the vehicle speeds.
 
 - ```/scan```
-Type: sensor_msgs/LaserScan
+Type: [sensor_msgs/LaserScan](http://docs.ros.org/api/sensor_msgs/html/msg/LaserScan.html)
 Range sensor readings.
 
 - ```/imu```
-Type: sensor_msgs/Imu
+Type: [sensor_msgs/Imu](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Imu.html)
 Inertial sensor readings.
 
 9. Controlling the Turtle3
 ```
 roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch
 ```
+Use 
+```
+rostopic echo /cmd_vel
+```
+to check what is being published to control the robot.
+
 10. Controlling via rqt_gui
 ```
 rosrun rqt_gui rqt_gui
 ```
+Add Robot Steering plugin with ```/cmd_vel``` as topic. Check if the simulated robot moves.
 
 11. References
  - [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials)
  - [TurtleBot3 eManual](http://emanual.robotis.com/docs/en/platform/turtlebot3/overview/)
+
+12. What is missing:
+ - [Package creation](http://wiki.ros.org/ROS/Tutorials/CreatingPackage)
+ - [```rosserial```](http://wiki.ros.org/rosserial)
