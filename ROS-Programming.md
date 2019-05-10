@@ -26,5 +26,10 @@ Setting up parameters
 4. Running the simulation
 Using our created roslaunch file.
 ```
-roslaunch
+roslaunch turtle_controller simulation.launch
 ```
+5. Subscribing to topics
+Code snippet
+
+7. Using the simulated lidar as obstacle detector
+Code snippet
