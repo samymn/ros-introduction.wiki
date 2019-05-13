@@ -101,9 +101,6 @@ It is a more complete way of running nodes!
 ```xml
 <launch>
 
-  <!-- Sets the model environment variable -->
-  <env name="TURTLEBOT3_MODEL" value="burger" />
-
   <!-- To launch the gazebo simulator -->
   <include file="$(find turtlebot3_gazebo)/launch/turtlebot3_empty_world.launch" />
 
@@ -112,6 +109,18 @@ It is a more complete way of running nodes!
 
 </launch>
 ```
+NOTE: Using
+```
+  <!-- Sets the model environment variable -->
+  <env name="TURTLEBOT3_MODEL" value="burger" />
+```
+in the launchfile will not work. As stated [here](http://wiki.ros.org/roslaunch/XML/env), the ```<env>``` tag will not be recognized when passed to the included launchfile (it uses $(env TURTLEBOT_MODEL)).
+
+To have this permanently set, add the export to your ```.bashrc``` file:
+```
+export TURTLEBOT3_MODEL=burger
+```
+
 3. Try out the launchfile:
 ```
 roslaunch turtle_controller turtle_controller.launch
