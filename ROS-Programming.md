@@ -9,7 +9,7 @@
 1. Source your workspace, if not done automatically.
 2. From the ```workspace/src``` folder:
 ```
-catkin_create_pkg pkg_name dependency_1 dependency_n
+catkin_create_pkg pkg_name dependency_1 ... dependency_n
 ```
 
 For our example:
