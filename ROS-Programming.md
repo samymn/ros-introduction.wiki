@@ -73,6 +73,13 @@ chmod +x velocity_publisher.py
 
 3. Run it!
 ```
+export TURTLEBOT3_MODEL=burger
+```
+```
+roslaunch turtlebot3_gazebo turtlebot3_empty_world.launch
+```
+From another terminal:
+```
 rosrun turtle_controller velocity_publisher.py
 ```
 
