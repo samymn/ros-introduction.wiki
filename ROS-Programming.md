@@ -136,8 +136,8 @@ class ObstacleDetector:
         rospy.init_node('obstacle_detector', anonymous=True)
         
     def callback(self, data):
-		ranges = data.ranges
-		print "Minimal range: ", min(ranges)
+                ranges = data.ranges
+                print "Minimal range: ", min(ranges)
     
         
 if __name__ == '__main__':
