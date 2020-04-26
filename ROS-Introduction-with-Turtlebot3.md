@@ -116,7 +116,7 @@ rosrun rqt_graph rqt_graph
 ```
 Getting information from topics:
 ```
-rosrun rqt_graph rqt_graph
+rostopic info /topic_name
 ```
 
 What is important:
