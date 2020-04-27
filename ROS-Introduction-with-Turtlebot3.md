@@ -1,23 +1,23 @@
 Tutorial from 27.04.2020.
 
-0. Summary:
+# Summary:
 
   - ROS Concepts
   - Useful tools
   - Simulation of the Turtlebot3
 
-1. [ROS Introduction](http://wiki.ros.org/ROS/Introduction)
+# [ROS Introduction](http://wiki.ros.org/ROS/Introduction)
   * Requirements
     - Ubuntu Linux (18.04 LTS)
     - Basic programming skills
   * [Concepts](http://wiki.ros.org/ROS/Concepts)
   * [Robots](https://robots.ros.org/)
 
-2. [ROS Installation](http://wiki.ros.org/ROS/Installation)
+# [ROS Installation](http://wiki.ros.org/ROS/Installation)
 
 Go for the ```ros-melodic-desktop-full```!
 
-3. [TurtleBot3 packages](http://emanual.robotis.com/docs/en/platform/turtlebot3/overview/)
+# [TurtleBot3 packages](http://emanual.robotis.com/docs/en/platform/turtlebot3/overview/)
 
 Extra step:
 ```
@@ -29,14 +29,14 @@ Provided with the installation of ```ros-melodic-turtlebot3```.
 - Control
 - Simulation
 
-4. Simulating the Turtle with Gazebo
+# Simulating the Turtle with Gazebo
 
 ```
 export TURTLEBOT3_MODEL=burger
 roslaunch turtlebot3_gazebo turtlebot3_empty_world.launch
 ```
 
-5. Observing messages with ```rostopic```
+# Observing messages with ```rostopic```
 
 Running
 ```
@@ -87,7 +87,7 @@ Range sensor readings.
 Type: [sensor_msgs/Imu](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Imu.html)
 Inertial sensor readings.
 
-6. Controlling the Turtle3
+# Controlling the Turtle3
 ```
 roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch
 ```
@@ -97,7 +97,7 @@ rostopic echo /cmd_vel
 ```
 to check what is being published to control the robot.
 
-7. Running nodes
+# Running nodes
 
 The ```rosnode``` command is used to get info from running nodes. Try:
 ```
@@ -129,14 +129,14 @@ In yet another terminal:
 rosnode list
 ```
 
-8. Controlling via rqt_gui
+# Controlling via rqt_gui
 ```
 rosrun rqt_gui rqt_gui
 ```
 
 Add Robot Steering plugin with ```/cmd_vel``` as topic. Check if the simulated robot moves.
 
-9. List of important tools
+# List of important tools
 
 - Commands:
   - ```rostopic```
@@ -152,10 +152,10 @@ Add Robot Steering plugin with ```/cmd_vel``` as topic. Check if the simulated r
 - Gazebo simulator
  - ```gazebo_ros```
 
-10. References
+# References
  - [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials)
  - [TurtleBot3 eManual](http://emanual.robotis.com/docs/en/platform/turtlebot3/overview/)
 
-11. What is missing:
+# What is missing:
  - [Package creation](http://wiki.ros.org/ROS/Tutorials/CreatingPackage)
  - [```rosserial```](http://wiki.ros.org/rosserial)
