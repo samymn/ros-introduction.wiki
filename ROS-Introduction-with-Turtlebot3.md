@@ -13,76 +13,24 @@ Tutorial from 27.04.2020.
   * [Concepts](http://wiki.ros.org/ROS/Concepts)
   * [Robots](https://robots.ros.org/)
 
-2. [Installation](http://wiki.ros.org/ROS/Installation)
+2. [ROS Installation](http://wiki.ros.org/ROS/Installation)
 
 Go for the ```ros-melodic-desktop-full```!
+
+3. [TurtleBot3 packages](http://emanual.robotis.com/docs/en/platform/turtlebot3/overview/)
 
 Extra step:
 ```
 sudo apt-get install ros-melodic-turtlebot3 ros-melodic-turtlebot3-simulations
 ```
-3. [Workspace Configuration](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
-
-4. Tools
-
-- Commands:
-  - ```rosnode```
-  - ```rostopic```
-  - ```roscd```
-
-- Framework and package build tools:
-  - ```rosdep```
-  - ```catkin_make```
-  - ```catkin_create_pkg```
-
-- Visualization:
- - ```rqt_graph```
- - ```rviz```
-
-- Gazebo simulator
- - ```gazebo_ros```
-
-5. [TurtleBot3 packages](http://emanual.robotis.com/docs/en/platform/turtlebot3/overview/)
-
 Provided with the installation of ```ros-melodic-turtlebot3```.
 
 - Hardware
 - Control
 - Simulation
 
-6. Running nodes
-- Using rosrun:
+4. Simulating the Turtle with Gazebo
 
-```
-roscore
-```
-And in another terminal:
-```
-rosrun package_name exec_name
-```
-In yet another terminal:
-```
-rosnode list
-```
-
-To get info from nodes:
-```
-rosnode info /node_name
-```
-
-Example:
-
-```
-rosnode info /rosout
-```
-
-- Using roslaunch:
-
-```
-roslaunch package_name launchfile
-```
-
-7. Simulating the Turtle with Gazebo
 ```
 export TURTLEBOT3_MODEL=burger
 roslaunch turtlebot3_gazebo turtlebot3_empty_world.launch
@@ -153,11 +101,62 @@ rostopic echo /cmd_vel
 ```
 to check what is being published to control the robot.
 
+6. Running nodes
+- Using rosrun:
+
+```
+roscore
+```
+And in another terminal:
+```
+rosrun package_name exec_name
+```
+In yet another terminal:
+```
+rosnode list
+```
+
+To get info from nodes:
+```
+rosnode info /node_name
+```
+
+Example:
+
+```
+rosnode info /rosout
+```
+
+- Using roslaunch:
+
+```
+roslaunch package_name launchfile
+```
+
 10. Controlling via rqt_gui
 ```
 rosrun rqt_gui rqt_gui
 ```
 Add Robot Steering plugin with ```/cmd_vel``` as topic. Check if the simulated robot moves.
+
+5. List of important tools
+
+- Commands:
+  - ```rosnode```
+  - ```rostopic```
+  - ```roscd```
+
+- Framework and package build tools:
+  - ```rosdep```
+  - ```catkin_make```
+  - ```catkin_create_pkg```
+
+- Visualization:
+ - ```rqt_graph```
+ - ```rviz```
+
+- Gazebo simulator
+ - ```gazebo_ros```
 
 11. References
  - [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials)
