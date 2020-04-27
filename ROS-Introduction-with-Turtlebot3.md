@@ -36,7 +36,7 @@ export TURTLEBOT3_MODEL=burger
 roslaunch turtlebot3_gazebo turtlebot3_empty_world.launch
 ```
 
-8. Observing messages
+5. Observing messages with ```rostopic```
 
 Running
 ```
@@ -91,7 +91,7 @@ Range sensor readings.
 Type: [sensor_msgs/Imu](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Imu.html)
 Inertial sensor readings.
 
-9. Controlling the Turtle3
+6. Controlling the Turtle3
 ```
 roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch
 ```
@@ -101,13 +101,9 @@ rostopic echo /cmd_vel
 ```
 to check what is being published to control the robot.
 
-6. Running nodes
-- Using rosrun:
+7. Running nodes with ```rosrun```
 
-```
-roscore
-```
-And in another terminal:
+In another terminal, type:
 ```
 rosrun package_name exec_name
 ```
@@ -127,19 +123,13 @@ Example:
 rosnode info /rosout
 ```
 
-- Using roslaunch:
-
-```
-roslaunch package_name launchfile
-```
-
-10. Controlling via rqt_gui
+8. Controlling via rqt_gui
 ```
 rosrun rqt_gui rqt_gui
 ```
 Add Robot Steering plugin with ```/cmd_vel``` as topic. Check if the simulated robot moves.
 
-5. List of important tools
+9. List of important tools
 
 - Commands:
   - ```rosnode```
@@ -158,10 +148,10 @@ Add Robot Steering plugin with ```/cmd_vel``` as topic. Check if the simulated r
 - Gazebo simulator
  - ```gazebo_ros```
 
-11. References
+10. References
  - [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials)
  - [TurtleBot3 eManual](http://emanual.robotis.com/docs/en/platform/turtlebot3/overview/)
 
-12. What is missing:
+11. What is missing:
  - [Package creation](http://wiki.ros.org/ROS/Tutorials/CreatingPackage)
  - [```rosserial```](http://wiki.ros.org/rosserial)
