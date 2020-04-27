@@ -1,9 +1,11 @@
 # Summary
+- Workspace configuration
 - Package creation
 - Topic Publisher
 - Launchfiles
 - Topic Subscriber
 
+# [Workspace Configuration](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
 
 # Package creation
 1. Source your workspace, if not done automatically.
@@ -183,3 +185,9 @@ chmod +x obstacle_detector.py
 roslaunch turtle_controller obstacle_detector.launch
 ```
 5. Have fun!
+
+# Framework and package build tools:
+  - ```rosdep```
+  - ```catkin_make```
+  - ```catkin_create_pkg```
+
