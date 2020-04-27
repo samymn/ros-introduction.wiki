@@ -118,7 +118,7 @@ The ```rosrun``` command allows you to execute specific modules from a package, 
 ```
 rosrun package_name exec_name
 ```
-Try this out:
+Try this out to check how nodes are connected to each other:
 
 ```
 rosrun rqt_graph rqt_graph
