@@ -1,6 +1,9 @@
-Tutorial from 29.04.2019.
+Tutorial from 27.04.2020.
 
 0. Summary:
+  - Requirements
+    - Ubuntu Linux (18.04 LTS)
+    - Basic programming skills
   - ROS Concepts
   - Useful tools
   - Simulation of the Turtlebot3
