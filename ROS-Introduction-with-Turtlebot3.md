@@ -61,11 +61,7 @@ gives:
 /scan
 /tf
 ```
-Try this out:
 
-```
-rosrun rqt_graph rqt_graph
-```
 Getting information from topics:
 ```
 rostopic info /topic_name
@@ -101,18 +97,13 @@ rostopic echo /cmd_vel
 ```
 to check what is being published to control the robot.
 
-7. Running nodes with ```rosrun```
+7. Running nodes
 
-In another terminal, type:
-```
-rosrun package_name exec_name
-```
-In yet another terminal:
+The ```rosnode``` command is used to get info from running nodes. Try:
 ```
 rosnode list
 ```
-
-To get info from nodes:
+To find information about a specific node:
 ```
 rosnode info /node_name
 ```
@@ -123,26 +114,39 @@ Example:
 rosnode info /rosout
 ```
 
+The ```rosrun``` command allows you to execute specific modules from a package, like:
+```
+rosrun package_name exec_name
+```
+Try this out:
+
+```
+rosrun rqt_graph rqt_graph
+```
+
+In yet another terminal:
+```
+rosnode list
+```
+
 8. Controlling via rqt_gui
 ```
 rosrun rqt_gui rqt_gui
 ```
+
 Add Robot Steering plugin with ```/cmd_vel``` as topic. Check if the simulated robot moves.
 
 9. List of important tools
 
 - Commands:
-  - ```rosnode```
   - ```rostopic```
-  - ```roscd```
+  - ```rosnode```
+  - ```roslaunch```
+  - ```rosrun```
 
-- Framework and package build tools:
-  - ```rosdep```
-  - ```catkin_make```
-  - ```catkin_create_pkg```
-
-- Visualization:
+- Visualization and control:
  - ```rqt_graph```
+ - ```rqt_gui```
  - ```rviz```
 
 - Gazebo simulator
